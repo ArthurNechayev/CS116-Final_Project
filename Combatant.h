@@ -22,7 +22,7 @@ protected:
     Skill skill;
 
 public:
-    Combatant(std::string cN, int hp, int en, int atk, int def, Skill s);
+    Combatant(std::string n, int hp, int en, int atk, int def, Skill s);
     virtual ~Combatant() = default;
 
     // Getters
